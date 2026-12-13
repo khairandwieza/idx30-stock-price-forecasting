@@ -1,0 +1,37 @@
+Horizon,Model,Kriteria,Ticker,Nilai
+1,XGBoost,Perbaikan relatif terbesar,SMGR.JK,-0.9376464432799381
+1,XGBoost,Penurunan performa relatif terbesar,PGAS.JK,21.97549290812404
+1,XGBoost,SSE B terbesar,SMGR.JK,751785110.9154154
+1,XGBoost,Perubahan SSE terbesar,BBCA.JK,18686455.086479962
+1,LSTM,Perbaikan relatif terbesar,PGAS.JK,-18.922572132341763
+1,LSTM,Penurunan performa relatif terbesar,UNVR.JK,108.03641032900968
+1,LSTM,SSE B terbesar,SMGR.JK,446832080.9403352
+1,LSTM,Perubahan SSE terbesar,SMGR.JK,323261841.524171
+1,LSTM-Attention,Perbaikan relatif terbesar,UNVR.JK,-33.75453722165786
+1,LSTM-Attention,Penurunan performa relatif terbesar,ANTM.JK,12.432463602847378
+1,LSTM-Attention,SSE B terbesar,UNTR.JK,120867596.43953922
+1,LSTM-Attention,Perubahan SSE terbesar,SMGR.JK,-101685009.18675226
+5,XGBoost,Perbaikan relatif terbesar,ANTM.JK,-9.79783661624557
+5,XGBoost,Penurunan performa relatif terbesar,PGAS.JK,8.882624077834244
+5,XGBoost,SSE B terbesar,SMGR.JK,869159024.4062188
+5,XGBoost,Perubahan SSE terbesar,BMRI.JK,-17006723.493240833
+5,LSTM,Perbaikan relatif terbesar,BBCA.JK,-9.484741890314108
+5,LSTM,Penurunan performa relatif terbesar,SMGR.JK,22.866835824730636
+5,LSTM,SSE B terbesar,UNTR.JK,630306726.0041177
+5,LSTM,Perubahan SSE terbesar,SMGR.JK,175078905.73214537
+5,LSTM-Attention,Perbaikan relatif terbesar,BBCA.JK,-11.487464171697848
+5,LSTM-Attention,Penurunan performa relatif terbesar,INKP.JK,9.563314905799114
+5,LSTM-Attention,SSE B terbesar,SMGR.JK,743585957.9489417
+5,LSTM-Attention,Perubahan SSE terbesar,SMGR.JK,-149456300.50397682
+10,XGBoost,Perbaikan relatif terbesar,SMGR.JK,-5.550804206065896
+10,XGBoost,Penurunan performa relatif terbesar,PGAS.JK,12.294862348777391
+10,XGBoost,SSE B terbesar,UNTR.JK,1186074428.7216964
+10,XGBoost,Perubahan SSE terbesar,SMGR.JK,-117339318.28024709
+10,LSTM,Perbaikan relatif terbesar,BBCA.JK,-16.220521994572344
+10,LSTM,Penurunan performa relatif terbesar,INKP.JK,12.152781554920967
+10,LSTM,SSE B terbesar,UNTR.JK,1179878809.7728262
+10,LSTM,Perubahan SSE terbesar,SMGR.JK,-206636109.62199676
+10,LSTM-Attention,Perbaikan relatif terbesar,BMRI.JK,-27.039710488860113
+10,LSTM-Attention,Penurunan performa relatif terbesar,INCO.JK,17.252890728425708
+10,LSTM-Attention,SSE B terbesar,UNTR.JK,1290741935.620216
+10,LSTM-Attention,Perubahan SSE terbesar,SMGR.JK,-147861965.77043283

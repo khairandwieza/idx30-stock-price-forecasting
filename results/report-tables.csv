@@ -1,0 +1,16 @@
+report_table,latex_label,sources_under_results_tables
+4.1,tab:bab4-sekuens,optimization/window_counts.csv; audit/prediction_replay_status.csv
+4.2,tab:bab4-fold,optimization/fold_plan.csv
+4.3,tab:bab4-validasi-terpilih,optimization/validation_rmse_by_fold.csv; optimization/selected_hyperparameters.csv
+4.4,tab:bab4-param-lstm,optimization/selected_hyperparameters.csv
+4.5,tab:bab4-param-xgb,optimization/selected_hyperparameters.csv
+4.6,tab:bab4-latih-a,"t{1,5,10}/train_test_metrics.csv"
+4.7,tab:bab4-uji-a,"t{1,5,10}/train_test_metrics.csv"
+4.8,tab:bab4-latih-b,"t{1,5,10}/train_test_metrics.csv"
+4.9,tab:bab4-uji-b,"t{1,5,10}/train_test_metrics.csv"
+4.10,tab:bimbingan-r2,comparison/pooled_and_stock_r2.csv
+4.11,tab:bimbingan-konfigurasi-xgb,diagnostics/xgboost_full_test.csv; diagnostics/xgboost_cv_comparison.csv; diagnostics/xgboost_common_sample_gap.csv
+4.12,tab:bab4-makro-metrik,comparison/common_origin_metrics.csv
+4.13,tab:bimbingan-dm,statistics/main_dm_hac_holm.csv
+4.14,tab:bab4-selisih-makro,comparison/scenario_rmse_change.csv; comparison/stock_counts.csv
+4.15,tab:revisi-shap-porsi,shap/ohlcv_external_shares.csv

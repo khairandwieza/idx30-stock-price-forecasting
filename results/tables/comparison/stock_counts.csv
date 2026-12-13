@@ -1,0 +1,10 @@
+Horizon,Model,Membaik,Tetap,Memburuk
+1,LSTM,17,0,8
+1,LSTM-Attention,5,0,20
+1,XGBoost,1,0,24
+5,LSTM,6,0,19
+5,LSTM-Attention,18,0,7
+5,XGBoost,17,0,8
+10,LSTM,11,0,14
+10,LSTM-Attention,16,0,9
+10,XGBoost,5,0,20
